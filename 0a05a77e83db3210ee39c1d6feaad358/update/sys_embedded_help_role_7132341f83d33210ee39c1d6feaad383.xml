@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1256353_iplookup.ipaddressinfo_user" name="x_1256353_iplookup.ipaddressinfo_user">2532305b83d33210ee39c1d6feaad3fd</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-03 12:24:50</sys_created_on>
+        <sys_id>7132341f83d33210ee39c1d6feaad383</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>2532305b83d33210ee39c1d6feaad3fd</sys_name>
+        <sys_package display_value="IPLookup" source="x_1256353_iplookup">0a05a77e83db3210ee39c1d6feaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="IPLookup">0a05a77e83db3210ee39c1d6feaad358</sys_scope>
+        <sys_update_name>sys_embedded_help_role_7132341f83d33210ee39c1d6feaad383</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-03 12:24:50</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
